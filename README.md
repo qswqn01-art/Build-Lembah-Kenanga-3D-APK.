@@ -7,3 +7,6 @@ GitHub Actions akan membangun APK debug setiap push ke `main`, atau secara manua
 
 ## Catatan
 Game memakai Three.js dari CDN, jadi koneksi internet diperlukan saat membuka game pertama kali. Ini adalah prototipe 3D awal; model lingkungan dibuat dari bentuk 3D sederhana.
+
+
+Build environment: JDK 17, Gradle 8.9, Android SDK 35.
